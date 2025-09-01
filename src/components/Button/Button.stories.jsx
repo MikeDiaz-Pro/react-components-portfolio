@@ -5,5 +5,5 @@ export default {
     component: Button
 }
 
-export const Primary = () => <Button label={"Click Me"} variant="primary"/>
+export const Primary = () => <Button label={"Click Me"} variant="primary" onClick={() => alert("Hi")}/>
 export const Secondary = () => <Button label={"Cancel"} variant="secondary"/>
